@@ -53,6 +53,6 @@ python Answers.py
 
 ## 👨‍💻 Author
 
-**Gagandeep Singh Gill**
+**Tushar Gandhi CU24260136**
 
 BCA – Python Libraries and Applications
